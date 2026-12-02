@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awesome Phonics — Learn to Read, Letter by Letter</title>
+  <meta name="description" content="A fun, free phonics site for early readers: letter sounds, word families, and an interactive sound quiz." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐸</text></svg>" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top">🐸 Awesome<span>Phonics</span></a>
+    <nav>
+      <a href="#letters">Letter Sounds</a>
+      <a href="#families">Word Families</a>
+      <a href="#quiz">Practice Quiz</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>Learn to read,<br /><span class="highlight">one sound at a time.</span></h1>
+      <p class="tagline">Tap a letter to hear its sound. Blend letters into words. Play the quiz and level up!</p>
+      <a class="cta" href="#quiz">Start practicing →</a>
+    </section>
+
+    <section id="letters" class="panel">
+      <h2>Letter Sounds</h2>
+      <p class="panel-sub">Click any letter to hear its sound. Say it out loud, then say the example word!</p>
+      <div id="letter-grid" class="letter-grid" aria-label="Alphabet letter sounds"></div>
+      <p id="sound-feedback" class="sound-feedback" role="status" aria-live="polite">Pick a letter above to begin 🔤</p>
+    </section>
+
+    <section id="families" class="panel">
+      <h2>Word Families</h2>
+      <p class="panel-sub">Words that rhyme share the same ending. Swap the first letter to make a whole new word!</p>
+      <div id="family-grid" class="family-grid"></div>
+    </section>
+
+    <section id="quiz" class="panel">
+      <h2>Practice Quiz</h2>
+      <p class="panel-sub">Which word starts with this sound?</p>
+      <div class="quiz-card">
+        <div id="quiz-prompt" class="quiz-prompt">🔊 <span id="quiz-letter">a</span></div>
+        <div id="quiz-options" class="quiz-options"></div>
+        <div id="quiz-feedback" class="quiz-feedback" role="status" aria-live="polite"></div>
+        <div class="quiz-score">Score: <span id="score">0</span> / <span id="asked">0</span></div>
+        <button id="quiz-next" class="cta small" type="button">Next question →</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built in the Brightwater AI Masterclass — maintained by the Pi coding agent. 🐸</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
